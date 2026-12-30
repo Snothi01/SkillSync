@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillSync</title>
+  <meta name="description" content="See which skills employers ask for, rate where you stand, and follow a week-by-week plan to close the gap.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2310222e'/%3E%3Cpath d='M8 22 L14 22 L14 10 L24 10' fill='none' stroke='%23f2a900' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='24' cy='10' r='3' fill='%230b7a75'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="theme.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="rail" id="rail" aria-label="Primary"></aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <section class="sql-drawer" id="sql-drawer" aria-label="SQL inspector" hidden></section>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  <div id="boot-help" style="position:fixed;inset:auto 1rem 1rem 1rem;max-width:34rem;margin:auto;padding:.9rem 1.1rem;border-radius:12px;background:#10222e;color:#fff;font:15px/1.5 system-ui,sans-serif">Starting SkillSync... If this message stays, check that <b>app.js</b> sits next to this file and that JavaScript is on.</div>
+  <script src="app.js"></script>
+  <noscript><p style="padding:2rem">SkillSync needs JavaScript to run.</p></noscript>
+</body>
+</html>
